@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+}
+.count{
+    font-size: 3rem;
+}
+
+button{
+
+    background-color:rgb(233, 184, 184);
+    padding: 10px 16px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    cursor: pointer;
+    font: 1em sans-serif;
+}
+
+changeBy{
+    width: 5rem;
+    height: 2rem;
+    font-size: 1rem;
+    margin: 16px 8px;
+}
